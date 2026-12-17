@@ -1,3 +1,5 @@
+**English** | [简体中文](#简体中文)
+
 # Hi, I'm Ray Cheng
 
 Accounting analytics student at HKU Business School | I build small, zero-dependency Windows utilities.
@@ -29,6 +31,50 @@ Accounting analytics student at HKU Business School | I build small, zero-depend
 - **Boring reliability**: idempotent writes, safe restore paths, clear error messages
 
 ## Toolbox
+
+![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+
+---
+
+## 简体中文
+
+# 你好，我是 Ray Cheng
+
+会计分析方向学生 @ 香港大学经管学院 | 我专注做小巧、零依赖的 Windows 小工具。
+
+## 关于我
+
+- 就读于香港大学经管学院，会计分析硕士（MAA，2027 届）
+- 悉尼科技大学（Distinction）与上海大学金融学专业毕业
+- 喜欢实用的 Windows 工具：单文件、单 exe，无安装器、无管理员权限、不臃肿
+- 对数据分析、财务自动化、AI 辅助工作流程感兴趣，喜欢把日常流程打磨得更顺滑
+- 这里的一切都**本地优先**：无遥测、无需云账号，数据留在你自己的电脑上
+
+## 精选项目
+
+| 项目 | 做什么 | 技术栈 |
+| --- | --- | --- |
+| [MailSchedule](https://github.com/YuiRCheng/mail-schedule-kit) | 把 Gmail 收件箱变成自动化日程：IMAP IDLE 实时监听新邮件，调用任意 OpenAI 兼容 AI 接口分类并抽取活动/截止时间/链接，写入本地 SQLite 日程库，把确定的日程幂等推送到 Google 日历，并生成可筛选的 HTML 日程日报。单窗口桌面应用，内置设置页（AI / Gmail / Google OAuth 三项连通测试）、中英文界面、浅/深色主题。 | Python · PyInstaller |
+| [AI Chat Sync](https://github.com/YuiRCheng/ai-chat-sync) | 本地优先的 Chrome 扩展 + Python 小助手：把 Gemini 与豆包网页对话增量备份为磁盘上的 Markdown 文件。无云账号、无遥测。 | JavaScript · Python |
+| [AuraWall](https://github.com/YuiRCheng/aurawall) | 跟随系统浅/深色模式自动切换与轮换桌面壁纸——纯 PowerShell + WinForms，零依赖，托盘图标、桌面右键菜单、中英双语控制台。 | PowerShell · WinForms |
+| [TrayKeep](https://github.com/YuiRCheng/traykeep) | 让选定的 Windows 应用在点关闭或最小化时隐藏到系统托盘而不是退出——每个应用独立托盘图标，真退出仍然方便，支持 Chromium/Electron 自定义标题栏。 | C# · WinForms |
+| [VirtuScreen](https://github.com/YuiRCheng/virtuscreen) | 一键把物理显示器切换为单个 1920×1080 虚拟显示器，再按一次恢复原来的布局——退出/重启安全恢复、全局热键、窗口召回助手。 | C# · WinForms |
+| [PocketShare](https://github.com/YuiRCheng/pocketshare) | 通过 HTTP 把选定的 Windows 文件夹与文件共享给手机（局域网或 Tailscale）——基于目录联接/符号链接，不移动原文件，内置搜索、主题与语言切换。 | Python |
+
+## 我的做法
+
+- **默认零依赖**：优先使用系统自带 PowerShell / .NET / Python 标准库；需要时做成单 exe 或单脚本
+- **本地优先与隐私**：文件落在本地磁盘，无遥测、无需注册账号
+- **细节到位**：托盘图标、全局热键、深浅色主题、中英双语 UI、内置设置页与连通测试
+- **可靠的工程习惯**：幂等写入、安全恢复路径、清晰的错误提示
+
+## 工具箱
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
