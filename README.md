@@ -1,12 +1,13 @@
-# Hi 👋
+# Hi, I'm Ray Cheng
 
-Finance & accounting-analytics student · I build small, zero-dependency, local-first Windows utilities.
+Accounting analytics student at HKU Business School | I build small, zero-dependency Windows utilities.
 
 ## About me
 
-- Background in finance and accounting analytics — currently a graduate student
-- I like practical Windows tools: single exe or single script, no installer, no admin rights, no bloat
-- Interested in data analytics, finance automation, AI-assisted workflows, and making everyday routines a little smoother
+- Pursuing the Master of Accounting Analytics (MAA) at HKU Business School (Class of 2027)
+- Finance graduate of the University of Technology Sydney (Distinction) and Shanghai University
+- I like practical Windows tools: single file, single exe, no installer, no admin rights, no bloat
+- Interested in data analytics, finance automation, AI-assisted workflows, and making everyday workflows a little smoother
 - Everything here is **local-first**: no telemetry, no cloud account required, your data stays on your machine
 
 ## Featured projects
