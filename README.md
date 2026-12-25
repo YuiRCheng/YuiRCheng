@@ -2,18 +2,20 @@
 
 # Hi, I'm Ray Cheng
 
-Accounting analytics student at HKU Business School | I build local-first software — from small, zero-dependency Windows utilities to self-hosted AI media pipelines.
+Accounting analytics student at HKU Business School | I use AI to smooth out everyday workflows — local-first tools that run entirely on your own machine.
 
 ## About me
 
 - Pursuing the Master of Accounting Analytics (MAA) at HKU Business School (Class of 2027)
 - Finance graduate of the University of Technology Sydney (Distinction) and Shanghai University
 - I like tools that stay on your own machine: a single script or exe when the job is small, a complete local stack (web player + local vision model + OCR + progress dashboard) when the job is big
-- What I keep coming back to: media archiving and search, creator attribution from watermarks and metadata, AI-assisted personal workflows, and Windows automation
+- What I keep coming back to: using AI to smooth out everyday workflows — media archiving and search, creator attribution from watermarks, schedules and chat backups, Windows automation
 - Interested in data analytics, finance automation, AI-assisted workflows, and making everyday workflows a little smoother
 - Everything here is **local-first**: no telemetry, no cloud account required, your data stays on your machine
 
 ## Featured projects
+
+These projects share one idea: **use AI to assist everyday workflows** — archiving what you care about, turning mail into a schedule, backing up chats, managing windows and files — with everything running locally on your own machine.
 
 > **Flagship: [FrameVault](https://github.com/YuiRCheng/framevault)** — my most complete project: a self-hosted personal media archive with local VLM auto-tagging, watermark-OCR creator attribution, content filtering, a responsive web player and a live tagging/task dashboard.
 
@@ -51,18 +53,20 @@ Accounting analytics student at HKU Business School | I build local-first softwa
 
 # 你好，我是 Ray Cheng
 
-会计分析方向学生 @ 香港大学经管学院 | 我做本地优先的软件：小到单文件、零依赖的 Windows 小工具，大到整套跑在自己电脑上的 AI 影像流水线。
+会计分析方向学生 @ 香港大学经管学院 | 我用 AI 辅助日常生活中的工作流：工具都在自己电脑上，本地优先。
 
 ## 关于我
 
 - 就读于香港大学经管学院，会计分析硕士（MAA，2027 届）
 - 悉尼科技大学（Distinction）与上海大学金融学专业毕业
 - 喜欢把工具留在自己电脑上：小任务就一个脚本或单 exe（无安装器、不臃肿），大任务就搭一套本地完整链路（网页播放器 + 本地视觉模型 + OCR + 进度看板）
-- 反复在做的方向：影像典藏与检索、从水印和元数据里做创作者归属、AI 辅助的个人工作流、Windows 自动化
+- 反复在做的方向：用 AI 辅助日常生活中的工作流——影像典藏与检索、从水印和元数据里做创作者归属、日程与对话备份、Windows 自动化
 - 对数据分析、财务自动化、AI 辅助工作流程感兴趣，喜欢把日常流程打磨得更顺滑
 - 这里的一切都**本地优先**：无遥测、无需云账号，数据留在你自己的电脑上
 
 ## 精选项目
+
+这些项目的共同点：**用 AI 辅助日常生活中的工作流**——资料典藏与检索、邮件变日程、对话备份、屏幕与文件管理……而且都跑在你自己的电脑上。
 
 > **旗舰项目：[FrameVault 帧藏](https://github.com/YuiRCheng/framevault)** —— 目前做得最完整的一个：本地影像典藏、智能打标与创作者署名工作台，覆盖多来源聚合、本地 VLM 打标、水印 OCR 创作者归属、内容过滤、响应式网页播放器与实时打标/任务看板。
 
