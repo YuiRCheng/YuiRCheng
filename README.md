@@ -34,6 +34,7 @@ These projects share one idea: **use AI to assist everyday workflows** — archi
 - **Finishing touches matter**: tray icons, global hotkeys, dark/light themes, English/中文 UI, and an in-app settings page with connection tests
 - **Boring reliability**: idempotent writes, safe restore paths, clear error messages
 - **Local models first**: vision tagging, OCR and content filtering run on your own GPU/CPU — the core workflow needs no cloud API
+- **Theme options everywhere**: every tool ships with light, dark and follow-system themes
 
 ## Toolbox
 
@@ -83,6 +84,7 @@ These projects share one idea: **use AI to assist everyday workflows** — archi
 - **细节到位**：托盘图标、全局热键、深浅色主题、中英双语 UI、内置设置页与连通测试
 - **可靠的工程习惯**：幂等写入、安全恢复路径、清晰的错误提示
 - **本地模型优先**：视觉打标、OCR、内容过滤都用能跑在本机显卡/CPU 上的小模型，核心流程不依赖云端 API
+- **主题三选一**：每个工具都内置浅色、深色与跟随系统主题
 
 ## 工具箱
 
