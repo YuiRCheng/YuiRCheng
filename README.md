@@ -17,8 +17,6 @@ Accounting analytics student at HKU Business School | I use AI to smooth out eve
 
 These projects share one idea: **use AI to assist everyday workflows** — archiving what you care about, turning mail into a schedule, backing up chats, managing windows and files — with everything running locally on your own machine.
 
-> **Flagship: [FrameVault](https://github.com/YuiRCheng/framevault)** — my most complete project: a self-hosted personal media archive with local VLM auto-tagging, watermark-OCR creator attribution, content filtering, a responsive web player and a live tagging/task dashboard.
-
 | Project | What it does | Stack |
 | --- | --- | --- |
 | **[FrameVault](https://github.com/YuiRCheng/framevault)** | Self-hosted personal media archive: aggregates X / Telegram / local folders / personal albums, auto-tags with a local Qwen3-VL model, attributes creators via watermark OCR + metadata (multi-account merge, aliases, creator roles, co-credit), keeps memes/stickers out with a content gate, and serves a responsive web player plus a live tagging & task dashboard. Zero-dependency Python server, local models only. | Python · SQLite |
