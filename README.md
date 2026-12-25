@@ -68,13 +68,13 @@ Accounting analytics student at HKU Business School | I build local-first softwa
 
 | 项目 | 做什么 | 技术栈 |
 | --- | --- | --- |
-| **[FrameVault 帧藏](https://github.com/YuiRCheng/framevault)** | 本地影像典藏、智能打标与创作者署名工作台：聚合 X / Telegram / 本地目录 / 个人相册，本地 Qwen3-VL 自动打多维标签，OCR 水印 + 元数据归属创作者（多账号合并、别名、角色体系、联合创作归属），内容过滤闸门挡表情包/贴纸，响应式网页播放器 + 实时打标与任务看板。纯标准库服务端，模型全部本地运行。 | Python · SQLite |
-| [MailSchedule](https://github.com/YuiRCheng/mail-schedule-kit) | 把 Gmail 收件箱变成自动化日程：IMAP IDLE 实时监听新邮件，调用任意 OpenAI 兼容 AI 接口分类并抽取活动/截止时间/链接，写入本地 SQLite 日程库，把确定的日程幂等推送到 Google 日历，并生成可筛选的 HTML 日程日报。单窗口桌面应用，内置设置页（AI / Gmail / Google OAuth 三项连通测试）、中英文界面、浅/深色主题。 | Python · PyInstaller |
-| [AI Chat Sync](https://github.com/YuiRCheng/ai-chat-sync) | 本地优先的 Chrome 扩展 + Python 小助手：把 Gemini 与豆包网页对话增量备份为磁盘上的 Markdown 文件。无云账号、无遥测。 | JavaScript · Python |
-| [AuraWall](https://github.com/YuiRCheng/aurawall) | 跟随系统浅/深色模式自动切换与轮换桌面壁纸——纯 PowerShell + WinForms，零依赖，托盘图标、桌面右键菜单、中英双语控制台。 | PowerShell · WinForms |
-| [TrayKeep](https://github.com/YuiRCheng/traykeep) | 让选定的 Windows 应用在点关闭或最小化时隐藏到系统托盘而不是退出——每个应用独立托盘图标，真退出仍然方便，支持 Chromium/Electron 自定义标题栏。 | C# · WinForms |
-| [VirtuScreen](https://github.com/YuiRCheng/virtuscreen) | 一键把物理显示器切换为单个 1920×1080 虚拟显示器，再按一次恢复原来的布局——退出/重启安全恢复、全局热键、窗口召回助手。 | C# · WinForms |
-| [PocketShare](https://github.com/YuiRCheng/pocketshare) | 通过 HTTP 把选定的 Windows 文件夹与文件共享给手机（局域网或 Tailscale）——基于目录联接/符号链接，不移动原文件，内置搜索、主题与语言切换。 | Python |
+| **[帧藏 FrameVault](https://github.com/YuiRCheng/framevault)** | 本地影像典藏、智能打标与创作者署名工作台：聚合 X / Telegram / 本地目录 / 个人相册，本地 Qwen3-VL 自动打多维标签，OCR 水印 + 元数据归属创作者（多账号合并、别名、角色体系、联合创作归属），内容过滤闸门挡表情包/贴纸，响应式网页播放器 + 实时打标与任务看板。纯标准库服务端，模型全部本地运行。 | Python · SQLite |
+| [邮件日程 MailSchedule](https://github.com/YuiRCheng/mail-schedule-kit) | 把 Gmail 收件箱变成自动化日程：IMAP IDLE 实时监听新邮件，调用任意 OpenAI 兼容 AI 接口分类并抽取活动/截止时间/链接，写入本地 SQLite 日程库，把确定的日程幂等推送到 Google 日历，并生成可筛选的 HTML 日程日报。单窗口桌面应用，内置设置页（AI / Gmail / Google OAuth 三项连通测试）、中英文界面、浅/深色主题。 | Python · PyInstaller |
+| [AI 对话同步 AI Chat Sync](https://github.com/YuiRCheng/ai-chat-sync) | 本地优先的 Chrome 扩展 + Python 小助手：把 Gemini 与豆包网页对话增量备份为磁盘上的 Markdown 文件。无云账号、无遥测。 | JavaScript · Python |
+| [氛围壁纸 AuraWall](https://github.com/YuiRCheng/aurawall) | 跟随系统浅/深色模式自动切换与轮换桌面壁纸——纯 PowerShell + WinForms，零依赖，托盘图标、桌面右键菜单、中英双语控制台。 | PowerShell · WinForms |
+| [托盘驻留 TrayKeep](https://github.com/YuiRCheng/traykeep) | 让选定的 Windows 应用在点关闭或最小化时隐藏到系统托盘而不是退出——每个应用独立托盘图标，真退出仍然方便，支持 Chromium/Electron 自定义标题栏。 | C# · WinForms |
+| [虚拟屏控 VirtuScreen](https://github.com/YuiRCheng/virtuscreen) | 一键把物理显示器切换为单个 1920×1080 虚拟显示器，再按一次恢复原来的布局——退出/重启安全恢复、全局热键、窗口召回助手。 | C# · WinForms |
+| [私链快享 PocketShare](https://github.com/YuiRCheng/pocketshare) | 通过 HTTP 把选定的 Windows 文件夹与文件共享给手机（局域网或 Tailscale）——基于目录联接/符号链接，不移动原文件，内置搜索、主题与语言切换。 | Python |
 
 ## 我的做法
 
