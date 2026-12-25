@@ -66,8 +66,6 @@ These projects share one idea: **use AI to assist everyday workflows** — archi
 
 这些项目的共同点：**用 AI 辅助日常生活中的工作流**——资料典藏与检索、邮件变日程、对话备份、屏幕与文件管理……而且都跑在你自己的电脑上。
 
-> **旗舰项目：[FrameVault 帧藏](https://github.com/YuiRCheng/framevault)** —— 目前做得最完整的一个：本地影像典藏、智能打标与创作者署名工作台，覆盖多来源聚合、本地 VLM 打标、水印 OCR 创作者归属、内容过滤、响应式网页播放器与实时打标/任务看板。
-
 | 项目 | 做什么 | 技术栈 |
 | --- | --- | --- |
 | **[帧藏 FrameVault](https://github.com/YuiRCheng/framevault)** | 本地影像典藏、智能打标与创作者署名工作台：聚合 X / Telegram / 本地目录 / 个人相册，本地 Qwen3-VL 自动打多维标签，OCR 水印 + 元数据归属创作者（多账号合并、别名、角色体系、联合创作归属），内容过滤闸门挡表情包/贴纸，响应式网页播放器 + 实时打标与任务看板。纯标准库服务端，模型全部本地运行。 | Python · SQLite |
