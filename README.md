@@ -2,13 +2,14 @@
 
 # Hi, I'm Ray Cheng
 
-Accounting analytics student at HKU Business School | I build small, zero-dependency Windows utilities.
+Accounting analytics student at HKU Business School | I build local-first software — from small, zero-dependency Windows utilities to self-hosted AI media pipelines.
 
 ## About me
 
 - Pursuing the Master of Accounting Analytics (MAA) at HKU Business School (Class of 2027)
 - Finance graduate of the University of Technology Sydney (Distinction) and Shanghai University
-- I like practical Windows tools: single file, single exe, no installer, no admin rights, no bloat
+- I like tools that stay on your own machine: a single script or exe when the job is small, a complete local stack (web player + local vision model + OCR + progress dashboard) when the job is big
+- What I keep coming back to: media archiving and search, creator attribution from watermarks and metadata, AI-assisted personal workflows, and Windows automation
 - Interested in data analytics, finance automation, AI-assisted workflows, and making everyday workflows a little smoother
 - Everything here is **local-first**: no telemetry, no cloud account required, your data stays on your machine
 
@@ -32,6 +33,7 @@ Accounting analytics student at HKU Business School | I build small, zero-depend
 - **Local-first & private**: files on disk, no telemetry, no required account
 - **Finishing touches matter**: tray icons, global hotkeys, dark/light themes, English/中文 UI, and an in-app settings page with connection tests
 - **Boring reliability**: idempotent writes, safe restore paths, clear error messages
+- **Local models first**: vision tagging, OCR and content filtering run on your own GPU/CPU — the core workflow needs no cloud API
 
 ## Toolbox
 
@@ -49,13 +51,14 @@ Accounting analytics student at HKU Business School | I build small, zero-depend
 
 # 你好，我是 Ray Cheng
 
-会计分析方向学生 @ 香港大学经管学院 | 我专注做小巧、零依赖的 Windows 小工具。
+会计分析方向学生 @ 香港大学经管学院 | 我做本地优先的软件：小到单文件、零依赖的 Windows 小工具，大到整套跑在自己电脑上的 AI 影像流水线。
 
 ## 关于我
 
 - 就读于香港大学经管学院，会计分析硕士（MAA，2027 届）
 - 悉尼科技大学（Distinction）与上海大学金融学专业毕业
-- 喜欢实用的 Windows 工具：单文件、单 exe，无安装器、无管理员权限、不臃肿
+- 喜欢把工具留在自己电脑上：小任务就一个脚本或单 exe（无安装器、不臃肿），大任务就搭一套本地完整链路（网页播放器 + 本地视觉模型 + OCR + 进度看板）
+- 反复在做的方向：影像典藏与检索、从水印和元数据里做创作者归属、AI 辅助的个人工作流、Windows 自动化
 - 对数据分析、财务自动化、AI 辅助工作流程感兴趣，喜欢把日常流程打磨得更顺滑
 - 这里的一切都**本地优先**：无遥测、无需云账号，数据留在你自己的电脑上
 
@@ -79,6 +82,7 @@ Accounting analytics student at HKU Business School | I build small, zero-depend
 - **本地优先与隐私**：文件落在本地磁盘，无遥测、无需注册账号
 - **细节到位**：托盘图标、全局热键、深浅色主题、中英双语 UI、内置设置页与连通测试
 - **可靠的工程习惯**：幂等写入、安全恢复路径、清晰的错误提示
+- **本地模型优先**：视觉打标、OCR、内容过滤都用能跑在本机显卡/CPU 上的小模型，核心流程不依赖云端 API
 
 ## 工具箱
 
